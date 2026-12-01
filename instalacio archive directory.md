@@ -49,4 +49,30 @@ Get-ADGroup -Filter *
 # Comprovar l'estat del controlador de domini
 dcdiag /q
 
+7. Configuració final del servidor
+## Configuració final del servidor
+
+| Paràmetre | Valor |
+|---|---|
+| Nom del servidor | ASO-SRV01 |
+| Sistema operatiu | Windows Server 2022 Core |
+| Domini | aso.local |
+| NetBIOS | ASO |
+| IP NAT | 10.0.2.15 |
+| IP Host-only | 192.168.56.50 |
+| Màscara de subxarxa | 255.255.255.0 |
+| Porta d'enllaç NAT | 10.0.2.2 |
+| DNS local | 127.0.0.1 |
+| DHCP IPv4 | Desactivat |
+| Distinguished Name | DC=aso,DC=local |
+| Port SSH | 22 |
+| Active Directory | Operatiu |
+| Servidor DNS | Operatiu |
+
+8. Preparar l'entorn per executar els scripts
+
+Import-Module ActiveDirectory
+
+$domini = (Get-ADDomain).DistinguishedName
+
 # Ja tenim preparat el archive directory 
