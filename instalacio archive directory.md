@@ -22,4 +22,31 @@ netsh interface ipv4 set address name="Ethernet 2" source=static address=192.168
 
 Set-DnsClientServerAddress -InterfaceAlias "Ethernet 2" -ServerAddresses "127.0.0.1"
 
+# Comprovar la configuració de xarxa
+ipconfig /all
+
+# Comprovar el domini
+Get-ADDomain
+
+# Comprovar els serveis
+Get-Service NTDS,DNS,ADWS
+
+# Comprovar el DNS intern
+Resolve-DnsName aso.local
+
+# Comprovar el DNS extern
+Resolve-DnsName github.com
+
+# Comprovar les OU
+Get-ADOrganizationalUnit -Filter *
+
+# Comprovar els usuaris
+Get-ADUser -Filter *
+
+# Comprovar els grups
+Get-ADGroup -Filter *
+
+# Comprovar l'estat del controlador de domini
+dcdiag /q
+
 # Ja tenim preparat el archive directory 
