@@ -217,3 +217,22 @@ Els tres missatges s'han registrat al fitxer `ous.log` amb la data i l'hora, sen
 
 Dono per superada la prova amb el CSV incorrecte.
 
+### Prova final de creació d'una OU amb la versió 7
+
+He modificat el fitxer `ous_prova_creacio.csv` per crear una nova OU anomenada `Prova_Creacio_V7`.
+
+He comprovat que la OU s'ha creat correctament i que el resultat s'ha registrat al fitxer `ous.log` amb la data i l'hora.
+
+Amb aquesta prova, he verificat que les modificacions introduïdes durant el desenvolupament del script no han afectat la seva funcionalitat principal.
+
+## Conclusió final
+
+He desenvolupat el script progressivament, creant diferents versions i solucionant els errors detectats durant les proves.
+
+El script final permet crear unitats organitzatives a partir d'un fitxer CSV, comprovar si ja existeixen, detectar rutes inexistents i gestionar errors de lectura del fitxer.
+
+També incorpora un sistema de registre de logs amb data i hora i un mecanisme de reintents en cas que el fitxer de logs estigui temporalment bloquejat.
+
+Després de realitzar les proves amb dades correctes i incorrectes, he comprovat que totes les funcionalitats previstes funcionen correctament.
+
+Com a limitació, no he comprovat el comportament del script quan el fitxer de logs continua bloquejat durant els cinc intents d'escriptura.
