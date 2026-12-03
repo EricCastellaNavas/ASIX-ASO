@@ -44,11 +44,7 @@ foreach ($fila in $dades) {
 
         if ($existeix) {
 
-            $missatge = "AVIS: La OU $nomOU ja existeix"
-
-            Write-Host $missatge
-            Add-Content -Path $log -Value $missatge
-
+            Escriure-Log "AVIS: La OU $nomOU ja existeix"
             continue
         }
 
@@ -56,24 +52,17 @@ foreach ($fila in $dades) {
         $rutaExisteix = Get-ADObject -Filter {DistinguishedName -eq $ruta} -ErrorAction Stop
 
         if (-not $rutaExisteix) {
-
-            $missatge = "ERROR: La ruta $ruta no existeix"
-
-            Write-Host $missatge
-            Add-Content -Path $log -Value $missatge
-
+            Escriure-Log "ERROR: La ruta $ruta no existeix"
             continue
         }
 
         # Creem la unitat organitzativa
-        New-ADOrganizationalUnit -Name $nomOU -Path $ruta -PassThru -ErrorAction Stop |
-            Tee-Object -FilePath $log -Append
+        New-ADOrganizationalUnit -Name $nomOU -Path $ruta -ErrorAction Stop
+
+        Escriure-Log "OK: La OU $nomOU s'ha creat correctament"
     }
     catch {
 
-        $missatge = "ERROR: $nomOU - $($_.Exception.Message)"
-
-        Write-Host $missatge
-        Add-Content -Path $log -Value $missatge
+        Escriure-Log "ERROR: $nomOU - $($_.Exception.Message)"
     }
 }
