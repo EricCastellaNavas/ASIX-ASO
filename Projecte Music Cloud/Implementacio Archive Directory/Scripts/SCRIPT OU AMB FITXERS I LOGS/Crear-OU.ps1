@@ -2,7 +2,7 @@
 $log = "$PSScriptRoot\ous.log"
 
 # Definim la ruta del fitxer CSV
-$csv = "$PSScriptRoot\Proves\ous_incorrectes.csv"
+$csv = "$PSScriptRoot\Proves\ous_prova.csv"
 
 # Funcio per registrar els logs
 function Escriure-Log {

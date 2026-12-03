@@ -156,3 +156,21 @@ Per solucionar-ho, crearé una funció que s'encarregarà de mostrar els missatg
 D'aquesta manera, també evitaré repetir les comandes `Write-Host` i `Add-Content` en diferents parts del script.
 
 Després de fer aquesta modificació, tornaré a comprovar el funcionament del script.
+
+### Resultat de la versió 6
+
+Després d'incorporar la funció `Escriure-Log`, he tornat a executar el script amb el CSV incorrecte.
+
+He comprovat que els avisos i els errors es mostren correctament a la terminal i es registren al fitxer `ous.log` amb la data i l'hora corresponents.
+
+També he verificat que es conserven els registres de les versions anteriors.
+
+Dono per superada la prova amb les dades incorrectes. A continuació, faré les proves finals per comprovar que totes les funcionalitats del script continuen funcionant correctament.
+
+### Prova de creació d'una OU amb la versió 6
+
+Com que totes les OU del projecte MusicCloud ja existien, he creat un nou fitxer anomenat `ous_prova_creacio.csv` per comprovar que les modificacions del script no han afectat la creació de les OU.
+
+He executat el script i he comprovat que la OU `Prova_Creacio` s'ha creat correctament i que el resultat s'ha registrat al fitxer `ous.log` amb la data i l'hora.
+
+Dono per superada la prova de creació d'una nova OU.
