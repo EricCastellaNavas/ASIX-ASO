@@ -9,8 +9,9 @@ foreach ($fila in $dades) {
 
     $nomOU = $fila.name
     $ruta = $fila.path
-    
+
     try {
+
         # Comprovem si la OU ja existeix
         $dn = "OU=$nomOU,$ruta"
 
@@ -24,14 +25,14 @@ foreach ($fila in $dades) {
             Add-Content -Path $log -Value $missatge
 
             continue
-         }
+        }
+
         # Creem la unitat organitzativa
         New-ADOrganizationalUnit -Name $nomOU -Path $ruta -PassThru -ErrorAction Stop |
             Tee-Object -FilePath $log -Append
     }
-    }
     catch {
-        # Registrem l'error
+
         $missatge = "ERROR: $nomOU - $($_.Exception.Message)"
 
         Write-Host $missatge
