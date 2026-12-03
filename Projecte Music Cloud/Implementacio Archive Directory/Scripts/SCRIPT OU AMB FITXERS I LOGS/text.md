@@ -80,3 +80,23 @@ Després d'executar el script amb el fitxer `ous_incorrectes.csv`, he comprovat 
 Per solucionar aquest problema, incorporaré un control d'errors mitjançant `try/catch` i utilitzaré la comanda `Add-Content` per guardar els missatges d'error al fitxer de logs.
 
 Després tornaré a executar el script amb el CSV incorrecte per comprovar que els errors es registren correctament.
+
+### Resultat de la incorporació del try/catch
+
+Després de modificar el script, he tornat a executar-lo amb el fitxer `ous_incorrectes.csv`.
+
+He comprovat que el `try/catch` captura correctament els errors, mostra un missatge més entenedor i permet continuar amb l'execució del script.
+
+També he comprovat que els errors es registren correctament al fitxer `ous.log`.
+
+El següent pas serà solucionar l'error que es produeix quan intentem crear una OU que ja existeix.
+
+### Resultat de la versió 2
+
+Després d'incorporar el `try/catch` al script, he tornat a executar la prova amb el CSV incorrecte.
+
+He comprovat que els tres errors apareixen a la terminal i es registren correctament al fitxer `ous.log`, sense eliminar els registres anteriors.
+
+Dono per solucionat el problema del registre dels errors.
+
+El següent pas serà comprovar si les OU ja existeixen abans d'intentar crear-les, per evitar l'error 8305.

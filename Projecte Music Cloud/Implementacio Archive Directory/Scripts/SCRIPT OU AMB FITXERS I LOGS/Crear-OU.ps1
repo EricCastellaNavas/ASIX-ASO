@@ -11,9 +11,24 @@ foreach ($fila in $dades) {
     $ruta = $fila.path
     
     try {
-        # Intentem crear la OU
+        # Comprovem si la OU ja existeix
+        $dn = "OU=$nomOU,$ruta"
+
+        $existeix = Get-ADOrganizationalUnit -Filter {DistinguishedName -eq $dn} -ErrorAction Stop
+
+        if ($existeix) {
+
+            $missatge = "AVIS: La OU $nomOU ja existeix"
+
+            Write-Host $missatge
+            Add-Content -Path $log -Value $missatge
+
+            continue
+         }
+        # Creem la unitat organitzativa
         New-ADOrganizationalUnit -Name $nomOU -Path $ruta -PassThru -ErrorAction Stop |
             Tee-Object -FilePath $log -Append
+    }
     }
     catch {
         # Registrem l'error
