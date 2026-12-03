@@ -61,3 +61,15 @@ L'objectiu d'aquesta prova és observar com es comporta el script quan intenta c
 Comprovaré els errors que es produeixin i si aquests queden registrats al fitxer `ous.log`.
 
 De moment, no afegiré cap control d'errors, ja que primer vull identificar-los i, posteriorment, solucionar-los individualment.
+
+### Prova amb el CSV incorrecte (Unhappy Path)
+
+He executat el script amb el fitxer `ous_incorrectes.csv` i he detectat dos tipus d'errors:
+
+- Error 8305: el script intenta crear una OU que ja existeix. Aquest error s'ha produït amb les OU MusicCloud i Usuaris.
+- Error ADIdentityNotFoundException: el script intenta crear una OU en una ruta que no existeix. Aquest error s'ha produït amb la OU Prova.
+
+També he comprovat que el script continua executant-se després de cada error.
+
+A continuació, comprovaré que els errors han quedat registrats al fitxer `ous.log` i començaré a modificar el script per solucionar-los individualment.
+
