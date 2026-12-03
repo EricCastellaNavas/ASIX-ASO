@@ -1,6 +1,9 @@
 # Llegim el fitxer CSV
 $dades = Import-Csv -Path "$PSScriptRoot\ous.csv" -Delimiter ";"
 
+# Definim la ruta del fitxer de logs
+$log = "$PSScriptRoot\ous.log"
+
 # Recorrem totes les files del CSV
 foreach ($fila in $dades) {
 
@@ -8,5 +11,6 @@ foreach ($fila in $dades) {
     $ruta = $fila.path
 
     # Creem la unitat organitzativa
-    New-ADOrganizationalUnit -Name $nomOU -Path $ruta
+     New-ADOrganizationalUnit -Name $nomOU -Path $ruta -PassThru *>&1 |
+        Tee-Object -FilePath $log -Append
 }
