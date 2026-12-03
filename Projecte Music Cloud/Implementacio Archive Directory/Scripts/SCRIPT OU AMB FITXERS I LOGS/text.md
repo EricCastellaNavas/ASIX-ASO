@@ -206,3 +206,14 @@ He comprovat que el script processa correctament les 19 OU del projecte MusicClo
 Durant aquesta execució no s'ha produït cap error d'escriptura al fitxer de logs.
 
 Dono per superada la prova amb el CSV correcte. A continuació, tornaré a comprovar les funcionalitats anteriors per assegurar-me que aquesta última modificació no les ha afectat.
+
+### Comprovació del CSV incorrecte amb la versió 7
+
+Després de solucionar els problemes d'escriptura al fitxer de logs, he tornat a executar el script amb el fitxer `ous_incorrectes.csv`.
+
+He comprovat que el control de les OU duplicades i de les rutes inexistents continua funcionant correctament.
+
+Els tres missatges s'han registrat al fitxer `ous.log` amb la data i l'hora, sense errors d'escriptura.
+
+Dono per superada la prova amb el CSV incorrecte.
+
