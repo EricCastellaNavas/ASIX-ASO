@@ -1,0 +1,4 @@
+name;path
+MusicCloud;DC=aso,DC=local
+Usuaris;OU=MusicCloud,DC=aso,DC=local
+Prova;OU=NoExisteix,DC=aso,DC=local
