@@ -146,3 +146,13 @@ Després de comprovar el control d'errors de lectura del CSV, he recuperat la ru
 He comprovat que el control de les OU duplicades i de les rutes inexistents continua funcionant correctament. També he verificat que es conserven els registres anteriors al fitxer `ous.log`.
 
 El següent pas serà millorar el format dels logs per facilitar-ne la lectura.
+
+### Versió 6 — Millora del format dels logs
+
+He observat que el fitxer de logs mostra informació innecessària quan es crea una OU i que els missatges no indiquen la data ni l'hora.
+
+Per solucionar-ho, crearé una funció que s'encarregarà de mostrar els missatges a la terminal i registrar-los al fitxer `ous.log` amb la data i l'hora corresponents.
+
+D'aquesta manera, també evitaré repetir les comandes `Write-Host` i `Add-Content` en diferents parts del script.
+
+Després de fer aquesta modificació, tornaré a comprovar el funcionament del script.

@@ -4,6 +4,17 @@ $log = "$PSScriptRoot\ous.log"
 # Definim la ruta del fitxer CSV
 $csv = "$PSScriptRoot\Proves\ous_incorrectes.csv"
 
+# Funcio per registrar els logs
+function Escriure-Log {
+    param ($missatge)
+
+    $data = Get-Date -Format "yyyy-MM-dd HH:mm:ss"
+    $registre = "[$data] $missatge"
+
+    Write-Host $registre
+    Add-Content -Path $log -Value $registre
+}
+
 # Intentem llegir el fitxer CSV
 try {
     $dades = Import-Csv -Path $csv -Delimiter ";" -ErrorAction Stop
