@@ -51,3 +51,13 @@ Per tant, dono per superada la prova amb les dades correctes.
 He observat que el fitxer de logs mostra molta informació innecessària de cada OU. Més endavant milloraré el format dels logs perquè siguin més fàcils de llegir.
 
 El següent pas serà executar el mateix script amb el fitxer `ous_incorrectes.csv` per detectar i analitzar els errors.
+
+### Preparació de la prova amb dades incorrectes (Unhappy Path)
+
+Una vegada comprovat que el script funciona correctament amb el fitxer `ous_correctes.csv`, modificaré la ruta del CSV dins del script perquè llegeixi el fitxer `ous_incorrectes.csv`.
+
+L'objectiu d'aquesta prova és observar com es comporta el script quan intenta crear OU que ja existeixen o quan la ruta indicada no és correcta.
+
+Comprovaré els errors que es produeixin i si aquests queden registrats al fitxer `ous.log`.
+
+De moment, no afegiré cap control d'errors, ja que primer vull identificar-los i, posteriorment, solucionar-los individualment.
