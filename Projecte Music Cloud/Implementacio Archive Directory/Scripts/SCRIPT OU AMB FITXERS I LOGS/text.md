@@ -31,3 +31,11 @@ El problema era que el nom i la ruta del fitxer CSV no eren correctes.
 Per solucionar-ho, he modificat la ruta del fitxer dins del script, indicant la carpeta `Proves` i el nom correcte del fitxer `ous_correctes.csv`.
 
 Després d'aquesta modificació, tornaré a executar el script per comprovar que funciona correctament.
+
+### Error detectat al fitxer CSV correcte
+
+En comprovar els resultats de la primera execució, he observat que no s'havia creat cap OU i que el fitxer de logs estava buit.
+
+En revisar el CSV, he detectat que les dues primeres files utilitzaven el domini musiccloud.local en lloc d'aso.local.
+
+He corregit les dues rutes per adaptar-les al domini del nostre servidor.
