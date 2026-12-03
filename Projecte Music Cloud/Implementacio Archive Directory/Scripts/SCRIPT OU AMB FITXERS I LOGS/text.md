@@ -21,3 +21,13 @@ Guardaré els resultats de les dues execucions al fitxer `ous.log`, sense sobree
 A partir dels errors detectats, aniré creant noves versions del script per solucionar-los individualment.
 
 Després de cada modificació, tornaré a fer les proves necessàries per comprovar que el script continua funcionant correctament i guardaré els nous resultats al fitxer `ous.log`.
+
+### Primer error detectat: ruta incorrecta del fitxer CSV
+
+En executar el script per primera vegada, PowerShell ha mostrat un error indicant que no podia trobar el fitxer `ous.csv`.
+
+El problema era que el nom i la ruta del fitxer CSV no eren correctes.
+
+Per solucionar-ho, he modificat la ruta del fitxer dins del script, indicant la carpeta `Proves` i el nom correcte del fitxer `ous_correctes.csv`.
+
+Després d'aquesta modificació, tornaré a executar el script per comprovar que funciona correctament.
