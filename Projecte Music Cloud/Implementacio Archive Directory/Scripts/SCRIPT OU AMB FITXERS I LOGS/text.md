@@ -100,3 +100,13 @@ He comprovat que els tres errors apareixen a la terminal i es registren correcta
 Dono per solucionat el problema del registre dels errors.
 
 El següent pas serà comprovar si les OU ja existeixen abans d'intentar crear-les, per evitar l'error 8305.
+
+### Resultat de la versió 3
+
+Després d'incorporar la comprovació de les OU duplicades, he tornat a executar el script amb el CSV incorrecte.
+
+He comprovat que, quan una OU ja existeix, el script mostra un avís, el registra al fitxer `ous.log` i continua amb la següent fila sense intentar crear-la.
+
+Encara es produeix un error quan la ruta indicada al CSV no existeix.
+
+Per solucionar aquest problema, a la versió següent incorporaré una comprovació de la ruta abans de crear la OU.

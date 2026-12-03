@@ -27,6 +27,19 @@ foreach ($fila in $dades) {
             continue
         }
 
+        # Comprovem si la ruta existeix
+        $rutaExisteix = Get-ADObject -Filter {DistinguishedName -eq $ruta} -ErrorAction Stop
+
+        if (-not $rutaExisteix) {
+
+            $missatge = "ERROR: La ruta $ruta no existeix"
+
+            Write-Host $missatge
+            Add-Content -Path $log -Value $missatge
+
+            continue
+        }
+
         # Creem la unitat organitzativa
         New-ADOrganizationalUnit -Name $nomOU -Path $ruta -PassThru -ErrorAction Stop |
             Tee-Object -FilePath $log -Append
