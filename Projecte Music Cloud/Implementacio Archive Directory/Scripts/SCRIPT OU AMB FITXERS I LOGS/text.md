@@ -73,3 +73,10 @@ També he comprovat que el script continua executant-se després de cada error.
 
 A continuació, comprovaré que els errors han quedat registrats al fitxer `ous.log` i començaré a modificar el script per solucionar-los individualment.
 
+### Error detectat en el registre dels logs
+
+Després d'executar el script amb el fitxer `ous_incorrectes.csv`, he comprovat que els errors apareixen a la terminal, però no es guarden al fitxer `ous.log`.
+
+Per solucionar aquest problema, incorporaré un control d'errors mitjançant `try/catch` i utilitzaré la comanda `Add-Content` per guardar els missatges d'error al fitxer de logs.
+
+Després tornaré a executar el script amb el CSV incorrecte per comprovar que els errors es registren correctament.
