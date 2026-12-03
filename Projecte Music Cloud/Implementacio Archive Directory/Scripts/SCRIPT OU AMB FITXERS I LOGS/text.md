@@ -39,3 +39,15 @@ En comprovar els resultats de la primera execució, he observat que no s'havia c
 En revisar el CSV, he detectat que les dues primeres files utilitzaven el domini musiccloud.local en lloc d'aso.local.
 
 He corregit les dues rutes per adaptar-les al domini del nostre servidor.
+
+### Prova amb el CSV correcte (Happy Path)
+
+Després de corregir els errors detectats anteriorment, he tornat a executar el script amb el fitxer `ous_correctes.csv`.
+
+He comprovat que s'han creat correctament les 19 unitats organitzatives del projecte MusicCloud i que els resultats s'han guardat al fitxer `ous.log`.
+
+Per tant, dono per superada la prova amb les dades correctes.
+
+He observat que el fitxer de logs mostra molta informació innecessària de cada OU. Més endavant milloraré el format dels logs perquè siguin més fàcils de llegir.
+
+El següent pas serà executar el mateix script amb el fitxer `ous_incorrectes.csv` per detectar i analitzar els errors.
