@@ -128,3 +128,21 @@ He incorporat un segon bloc `try/catch` per controlar els errors que es poden pr
 Si el fitxer no existeix o no es pot llegir, el script mostrarà un missatge d'error, el guardarà al fitxer `ous.log` i finalitzarà l'execució.
 
 Per comprovar que aquesta modificació funciona correctament, faré una prova indicant la ruta d'un fitxer CSV inexistent.
+
+### Resultat de la versió 5
+
+Per comprovar el control d'errors durant la lectura del CSV, he modificat temporalment la ruta del fitxer i he indicat un fitxer inexistent anomenat `no_existeix.csv`.
+
+En executar el script, he comprovat que detecta correctament l'error, mostra un missatge a la terminal, el registra al fitxer `ous.log` i finalitza l'execució.
+
+Dono per solucionat el problema de la lectura de fitxers CSV inexistents.
+
+A continuació, recuperaré la ruta del CSV incorrecte per comprovar que les funcionalitats de les versions anteriors continuen funcionant correctament.
+
+### Comprovació de les funcionalitats anteriors
+
+Després de comprovar el control d'errors de lectura del CSV, he recuperat la ruta del fitxer `ous_incorrectes.csv` i he tornat a executar el script.
+
+He comprovat que el control de les OU duplicades i de les rutes inexistents continua funcionant correctament. També he verificat que es conserven els registres anteriors al fitxer `ous.log`.
+
+El següent pas serà millorar el format dels logs per facilitar-ne la lectura.

@@ -2,7 +2,7 @@
 $log = "$PSScriptRoot\ous.log"
 
 # Definim la ruta del fitxer CSV
-$csv = "$PSScriptRoot\Proves\no_existeix.csv"
+$csv = "$PSScriptRoot\Proves\ous_incorrectes.csv"
 
 # Intentem llegir el fitxer CSV
 try {
