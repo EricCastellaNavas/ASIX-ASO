@@ -1,0 +1,23 @@
+# Versió 1 — Creació d'OU a partir d'un fitxer CSV
+
+## Preparació dels fitxers
+
+Primer he creat els tres fitxers necessaris:
+
+- `Crear-OU.ps1`: primera versió del script, sense control d'errors.
+- `ous_correctes.csv`: conté totes les OU del projecte MusicCloud amb les seves rutes correctes.
+- `ous_incorrectes.csv`: conté OU duplicades i rutes incorrectes per provocar errors durant l'execució.
+
+També utilitzaré el fitxer `ous.log` per guardar els resultats i els errors que es produeixin durant les proves.
+
+## Procediment de les proves
+
+Primer executaré el script amb el fitxer `ous_correctes.csv` per comprovar que es creen correctament totes les unitats organitzatives del projecte MusicCloud.
+
+Una vegada comprovat que el script funciona sense errors, l'executaré amb el fitxer `ous_incorrectes.csv` per observar els errors que es produeixen.
+
+Guardaré els resultats de les dues execucions al fitxer `ous.log`, sense sobreescriure els registres anteriors, per deixar constància de les proves realitzades.
+
+A partir dels errors detectats, aniré creant noves versions del script per solucionar-los individualment.
+
+Després de cada modificació, tornaré a fer les proves necessàries per comprovar que el script continua funcionant correctament i guardaré els nous resultats al fitxer `ous.log`.
