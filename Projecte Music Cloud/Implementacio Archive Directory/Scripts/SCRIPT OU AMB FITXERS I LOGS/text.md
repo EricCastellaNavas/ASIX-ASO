@@ -174,3 +174,17 @@ Com que totes les OU del projecte MusicCloud ja existien, he creat un nou fitxer
 He executat el script i he comprovat que la OU `Prova_Creacio` s'ha creat correctament i que el resultat s'ha registrat al fitxer `ous.log` amb la data i l'hora.
 
 Dono per superada la prova de creació d'una nova OU.
+
+### Error detectat durant les proves finals
+
+En comprovar el funcionament del script amb un fitxer CSV inexistent, he observat que l'error es registra correctament al fitxer `ous.log`, però no incorpora la data ni l'hora.
+
+Revisaré el primer bloc `try/catch` per assegurar-me que també utilitza la funció `Escriure-Log`, igual que la resta del script.
+
+### Correcció del registre d'errors de lectura del CSV
+
+He modificat el primer bloc `catch` perquè utilitzi la funció `Escriure-Log`.
+
+Després de tornar a executar el script amb un CSV inexistent, he comprovat que l'error es registra correctament amb la data i l'hora.
+
+Dono per superada aquesta prova. Només queda fer la comprovació final amb el CSV correcte del projecte MusicCloud.
