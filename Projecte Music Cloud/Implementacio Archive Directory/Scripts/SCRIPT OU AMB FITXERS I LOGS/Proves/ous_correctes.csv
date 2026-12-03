@@ -1,0 +1,3 @@
+name;path
+MusicCloud;DC=musiccloud,DC=local
+Usuaris;OU=MusicCloud,DC=musiccloud,DC=local
