@@ -110,3 +110,21 @@ He comprovat que, quan una OU ja existeix, el script mostra un avís, el registr
 Encara es produeix un error quan la ruta indicada al CSV no existeix.
 
 Per solucionar aquest problema, a la versió següent incorporaré una comprovació de la ruta abans de crear la OU.
+
+### Resultat de la versió 4
+
+Després d'incorporar la comprovació de les rutes, he tornat a executar el script amb el CSV incorrecte.
+
+He comprovat que el script detecta si la ruta no existeix abans d'intentar crear la OU. En aquest cas, mostra un missatge d'error i el registra al fitxer `ous.log`.
+
+També he comprovat que el control de les OU duplicades continua funcionant correctament i que es conserven els logs de les execucions anteriors.
+
+El següent pas serà incorporar el control d'errors durant la lectura del fitxer CSV.
+
+### Versió 5 — Control d'errors de lectura del CSV
+
+He incorporat un segon bloc `try/catch` per controlar els errors que es poden produir durant la lectura del fitxer CSV.
+
+Si el fitxer no existeix o no es pot llegir, el script mostrarà un missatge d'error, el guardarà al fitxer `ous.log` i finalitzarà l'execució.
+
+Per comprovar que aquesta modificació funciona correctament, faré una prova indicant la ruta d'un fitxer CSV inexistent.

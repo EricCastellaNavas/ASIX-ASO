@@ -1,8 +1,22 @@
-# Llegim el fitxer CSV
-$dades = Import-Csv -Path "$PSScriptRoot\Proves\ous_incorrectes.csv" -Delimiter ";"
-
 # Definim la ruta del fitxer de logs
 $log = "$PSScriptRoot\ous.log"
+
+# Definim la ruta del fitxer CSV
+$csv = "$PSScriptRoot\Proves\ous_incorrectes.csv"
+
+# Intentem llegir el fitxer CSV
+try {
+    $dades = Import-Csv -Path $csv -Delimiter ";" -ErrorAction Stop
+}
+catch {
+    $missatge = "ERROR: No s'ha pogut llegir el CSV - $($_.Exception.Message)"
+
+    Write-Host $missatge
+    Add-Content -Path $log -Value $missatge
+
+    exit 1
+}
+
 
 # Recorrem totes les files del CSV
 foreach ($fila in $dades) {
