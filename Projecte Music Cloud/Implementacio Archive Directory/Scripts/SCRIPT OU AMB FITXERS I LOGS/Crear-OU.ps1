@@ -2,7 +2,7 @@
 $log = "$PSScriptRoot\ous.log"
 
 # Definim la ruta del fitxer CSV
-$csv = "$PSScriptRoot\Proves\no_existeix.csv"
+$csv = "$PSScriptRoot\Proves\ous_correctes.csv"
 
 # Funcio per registrar els logs
 function Escriure-Log {
@@ -12,7 +12,22 @@ function Escriure-Log {
     $registre = "[$data] $missatge"
 
     Write-Host $registre
-    Add-Content -Path $log -Value $registre
+
+    for ($intent = 1; $intent -le 5; $intent++) {
+
+        try {
+            Add-Content -Path $log -Value $registre -ErrorAction Stop
+            return
+        }
+        catch {
+            if ($intent -eq 5) {
+                Write-Warning "No s'ha pogut escriure al fitxer de logs"
+            }
+            else {
+                Start-Sleep -Seconds 1
+            }
+        }
+    }
 }
 
 # Intentem llegir el fitxer CSV

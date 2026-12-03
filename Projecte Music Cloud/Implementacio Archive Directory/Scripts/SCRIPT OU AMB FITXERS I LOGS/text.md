@@ -188,3 +188,21 @@ He modificat el primer bloc `catch` perquè utilitzi la funció `Escriure-Log`.
 Després de tornar a executar el script amb un CSV inexistent, he comprovat que l'error es registra correctament amb la data i l'hora.
 
 Dono per superada aquesta prova. Només queda fer la comprovació final amb el CSV correcte del projecte MusicCloud.
+
+### Error detectat durant la prova final
+
+En executar el script amb el CSV correcte, he observat que alguns avisos apareixien a la terminal, però no es registraven al fitxer `ous.log`.
+
+Després de repetir la prova, he detectat que la comanda `Add-Content` generava un error perquè el fitxer de logs estava sent utilitzat per un altre procés.
+
+Per solucionar aquest problema, modificaré la funció `Escriure-Log` perquè, si no pot escriure al fitxer, esperi un segon i ho torni a intentar fins a un màxim de cinc intents.
+
+### Resultat de la versió 7
+
+Després de modificar la funció `Escriure-Log` per incorporar un màxim de cinc intents d'escriptura, he tornat a executar el script amb el fitxer `ous_correctes.csv`.
+
+He comprovat que el script processa correctament les 19 OU del projecte MusicCloud i que tots els avisos es registren al fitxer `ous.log` amb la data i l'hora.
+
+Durant aquesta execució no s'ha produït cap error d'escriptura al fitxer de logs.
+
+Dono per superada la prova amb el CSV correcte. A continuació, tornaré a comprovar les funcionalitats anteriors per assegurar-me que aquesta última modificació no les ha afectat.
