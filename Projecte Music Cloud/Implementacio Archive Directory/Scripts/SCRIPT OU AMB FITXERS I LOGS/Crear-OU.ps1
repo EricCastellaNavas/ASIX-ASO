@@ -1,5 +1,5 @@
 # Llegim el fitxer CSV
-$dades = Import-Csv -Path "$PSScriptRoot\ous.csv" -Delimiter ";"
+$dades = Import-Csv -Path "$PSScriptRoot\Proves\ous_correctes.csv" -Delimiter ";"
 
 # Definim la ruta del fitxer de logs
 $log = "$PSScriptRoot\ous.log"
