@@ -18,3 +18,16 @@ He preparat els fitxers següents:
 L'objectiu és comprovar que el script pot llegir les dades del fitxer CSV i crear els grups a Active Directory.
 
 Inicialment no incorporaré cap control d'errors. A partir de les proves realitzades, aniré millorant el script i solucionant els problemes detectats individualment.
+
+### Prova amb el CSV correcte (Happy Path)
+
+He executat la primera versió del script amb el fitxer `grups_correctes.csv`.
+
+He comprovat que s'han creat correctament els 10 grups del projecte MusicCloud i que tots tenen l'àmbit Global i la categoria Security.
+
+Durant l'execució no s'ha produït cap error.
+
+Dono per superada la prova amb les dades correctes.
+
+El següent pas serà executar el script amb el fitxer `grups_incorrectes.csv` per detectar i analitzar els errors que es produeixin.
+
