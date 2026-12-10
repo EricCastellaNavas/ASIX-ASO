@@ -31,3 +31,15 @@ Dono per superada la prova amb les dades correctes.
 
 El següent pas serà executar el script amb el fitxer `grups_incorrectes.csv` per detectar i analitzar els errors que es produeixin.
 
+### Prova amb el CSV incorrecte (Unhappy Path)
+
+He executat el script amb el fitxer `grups_incorrectes.csv` i he detectat dos tipus d'errors:
+
+- Error 1318: el script intenta crear un grup que ja existeix. Aquest error s'ha produït amb els grups GG_Direccio i GG_Administracio.
+- Error ADIdentityNotFoundException: el script intenta crear un grup en una ruta que no existeix. Aquest error s'ha produït amb el grup GG_Prova.
+
+També he comprovat que el script continua executant-se després de cada error.
+
+Actualment, els errors es mostren a la terminal, però no es registren en cap fitxer de logs.
+
+Per solucionar aquest problema, a la versió següent incorporaré un control d'errors mitjançant try/catch i un sistema de registre de logs.
