@@ -1,0 +1,11 @@
+name;path;scope;category
+GG_Direccio;OU=Departaments,OU=Grups,OU=MusicCloud,DC=musiccloud,DC=local;Global;Security
+GG_Administracio;OU=Departaments,OU=Grups,OU=MusicCloud,DC=musiccloud,DC=local;Global;Security
+GG_Suport_Tecnic;OU=Departaments,OU=Grups,OU=MusicCloud,DC=musiccloud,DC=local;Global;Security
+GG_Produccio_Musical;OU=Departaments,OU=Grups,OU=MusicCloud,DC=musiccloud,DC=local;Global;Security
+GG_Informatica;OU=Departaments,OU=Grups,OU=MusicCloud,DC=musiccloud,DC=local;Global;Security
+GG_Externs;OU=Departaments,OU=Grups,OU=MusicCloud,DC=musiccloud,DC=local;Global;Security
+GG_Projecte_Campanya_Estiu;OU=Projectes,OU=Grups,OU=MusicCloud,DC=musiccloud,DC=local;Global;Security
+GG_Caps_Departament;OU=Funcions,OU=Grups,OU=MusicCloud,DC=musiccloud,DC=local;Global;Security
+GG_Responsables_Administracio;OU=Funcions,OU=Grups,OU=MusicCloud,DC=musiccloud,DC=local;Global;Security
+GG_Administradors_Sistema;OU=Funcions,OU=Grups,OU=MusicCloud,DC=musiccloud,DC=local;Global;Security
