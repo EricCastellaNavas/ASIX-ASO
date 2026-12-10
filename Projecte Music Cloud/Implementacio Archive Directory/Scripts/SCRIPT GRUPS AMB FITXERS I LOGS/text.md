@@ -67,3 +67,17 @@ He observat que els logs mostren molta informació innecessària quan es crea un
 Dono per superada la versió 2.
 
 El següent pas serà incorporar una comprovació per detectar si els grups ja existeixen abans d'intentar crear-los.
+
+### Resultat de la versió 3
+
+He incorporat una comprovació mitjançant `Get-ADGroup` per detectar si un grup ja existeix abans d'intentar crear-lo.
+
+La comprovació es realitza mitjançant l'atribut `SamAccountName`.
+
+Després d'executar el script amb el CSV incorrecte, he comprovat que els grups duplicats generen un avís en lloc d'un error.
+
+També he verificat que els avisos i els errors es registren correctament al fitxer `grups.log`.
+
+Dono per solucionat el problema dels grups duplicats.
+
+El següent pas serà incorporar una comprovació de la ruta abans d'intentar crear el grup.
