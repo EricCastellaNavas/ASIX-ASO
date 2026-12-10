@@ -236,3 +236,13 @@ També incorpora un sistema de registre de logs amb data i hora i un mecanisme d
 Després de realitzar les proves amb dades correctes i incorrectes, he comprovat que totes les funcionalitats previstes funcionen correctament.
 
 Com a limitació, no he comprovat el comportament del script quan el fitxer de logs continua bloquejat durant els cinc intents d'escriptura.
+
+## Canvi del nom del domini
+
+Inicialment havia configurat el domini amb el nom `aso.local`, però el nom correcte del projecte era `musiccloud.local`.
+
+He realitzat el canvi de domini mitjançant l'eina `rendom`, mantenint totes les unitats organitzatives creades anteriorment.
+
+També he actualitzat el nom DNS del controlador de domini, les GPO, els registres DNS i les rutes dels fitxers CSV.
+
+Finalment, he comprovat el funcionament d'Active Directory, del DNS i del script de creació d'OU. Totes les proves realitzades han estat satisfactòries i s'han conservat les 19 OU del projecte sense necessitat de modificar el codi del script V7.
