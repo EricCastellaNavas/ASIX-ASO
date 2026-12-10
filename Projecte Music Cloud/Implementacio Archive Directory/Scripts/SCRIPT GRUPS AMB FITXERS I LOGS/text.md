@@ -81,3 +81,13 @@ També he verificat que els avisos i els errors es registren correctament al fit
 Dono per solucionat el problema dels grups duplicats.
 
 El següent pas serà incorporar una comprovació de la ruta abans d'intentar crear el grup.
+
+### Resultat de la versió 4
+
+He incorporat una comprovació mitjançant `Get-ADObject` per verificar que la ruta existeix abans d'intentar crear el grup.
+
+Després d'executar el script amb el CSV incorrecte, he comprovat que detecta correctament les rutes inexistents i registra un missatge d'error al fitxer `grups.log`.
+
+També he verificat que la comprovació dels grups duplicats continua funcionant correctament i que es conserven els registres anteriors.
+
+El següent pas serà incorporar un control d'
