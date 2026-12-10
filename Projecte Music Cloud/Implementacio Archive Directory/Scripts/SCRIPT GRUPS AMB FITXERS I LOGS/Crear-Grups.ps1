@@ -1,5 +1,5 @@
 # Llegim el fitxer CSV
-$dades = Import-Csv -Path "$PSScriptRoot\Proves\grups_correctes.csv" -Delimiter ";"
+$dades = Import-Csv -Path "$PSScriptRoot\Proves\grups_incorrectes.csv" -Delimiter ";"
 
 # Recorrem totes les files del CSV
 foreach ($fila in $dades) {
