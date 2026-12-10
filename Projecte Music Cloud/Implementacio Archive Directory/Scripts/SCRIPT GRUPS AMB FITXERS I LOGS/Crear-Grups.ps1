@@ -1,6 +1,9 @@
 # Llegim el fitxer CSV
 $dades = Import-Csv -Path "$PSScriptRoot\Proves\grups_incorrectes.csv" -Delimiter ";"
 
+# Definim la ruta del fitxer de logs
+$log = "$PSScriptRoot\grups.log"
+
 # Recorrem totes les files del CSV
 foreach ($fila in $dades) {
 
@@ -9,6 +12,18 @@ foreach ($fila in $dades) {
     $ambit = $fila.scope
     $categoria = $fila.category
 
-    # Creem el grup
-    New-ADGroup -Name $nomGrup -SamAccountName $nomGrup -Path $ruta -GroupScope $ambit -GroupCategory $categoria
+    try {
+
+        # Intentem crear el grup
+        New-ADGroup -Name $nomGrup -SamAccountName $nomGrup -Path $ruta -GroupScope $ambit -GroupCategory $categoria -PassThru -ErrorAction Stop |
+            Tee-Object -FilePath $log -Append
+    }
+    catch {
+
+        # Registrem l'error
+        $missatge = "ERROR: $nomGrup - $($_.Exception.Message)"
+
+        Write-Host $missatge
+        Add-Content -Path $log -Value $missatge
+    }
 }
