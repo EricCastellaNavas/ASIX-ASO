@@ -43,3 +43,13 @@ També he comprovat que el script continua executant-se després de cada error.
 Actualment, els errors es mostren a la terminal, però no es registren en cap fitxer de logs.
 
 Per solucionar aquest problema, a la versió següent incorporaré un control d'errors mitjançant try/catch i un sistema de registre de logs.
+
+### Versió 2 — Control d'errors i registre de logs
+
+He incorporat un bloc `try/catch` al script per capturar els errors durant la creació dels grups.
+
+També he incorporat les comandes `Tee-Object` i `Add-Content` per registrar els resultats al fitxer `grups.log`.
+
+Després d'executar el script amb el CSV incorrecte, he comprovat que els tres errors es mostren correctament a la terminal i es registren al fitxer de logs.
+
+El següent pas serà comprovar que el script també registra correctament la creació d'un grup nou.
