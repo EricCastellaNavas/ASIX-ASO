@@ -53,3 +53,17 @@ També he incorporat les comandes `Tee-Object` i `Add-Content` per registrar els
 Després d'executar el script amb el CSV incorrecte, he comprovat que els tres errors es mostren correctament a la terminal i es registren al fitxer de logs.
 
 El següent pas serà comprovar que el script també registra correctament la creació d'un grup nou.
+
+### Resultat de la versió 2
+
+Per comprovar que el script també registra les creacions correctes, he creat un fitxer anomenat `grups_prova.csv` amb un grup temporal anomenat `GG_Prova_Creacio`.
+
+He executat el script i he comprovat que el grup s'ha creat correctament a Active Directory.
+
+També he verificat que la informació del grup s'ha registrat al fitxer `grups.log` i que es conserven els errors de les execucions anteriors.
+
+He observat que els logs mostren molta informació innecessària quan es crea un grup correctament. Més endavant milloraré el format dels missatges.
+
+Dono per superada la versió 2.
+
+El següent pas serà incorporar una comprovació per detectar si els grups ja existeixen abans d'intentar crear-los.
