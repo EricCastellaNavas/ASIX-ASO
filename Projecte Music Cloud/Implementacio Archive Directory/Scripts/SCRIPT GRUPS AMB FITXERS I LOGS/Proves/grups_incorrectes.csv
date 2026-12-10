@@ -1,0 +1,4 @@
+name;path;scope;category
+GG_Direccio;OU=Departaments,OU=Grups,OU=MusicCloud,DC=musiccloud,DC=local;Global;Security
+GG_Administracio;OU=Departaments,OU=Grups,OU=MusicCloud,DC=musiccloud,DC=local;Global;Security
+GG_Prova;OU=NoExisteix,OU=Grups,OU=MusicCloud,DC=musiccloud,DC=local;Global;Security
