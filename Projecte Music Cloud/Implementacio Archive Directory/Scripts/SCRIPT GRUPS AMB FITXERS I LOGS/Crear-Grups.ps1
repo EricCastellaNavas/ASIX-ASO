@@ -14,7 +14,20 @@ foreach ($fila in $dades) {
 
     try {
 
-        # Intentem crear el grup
+        # Comprovem si el grup ja existeix
+        $existeix = Get-ADGroup -Filter {SamAccountName -eq $nomGrup} -ErrorAction Stop
+
+        if ($existeix) {
+
+            $missatge = "AVIS: El grup $nomGrup ja existeix"
+
+            Write-Host $missatge
+            Add-Content -Path $log -Value $missatge
+
+            continue
+        }
+
+        # Creem el grup
         New-ADGroup -Name $nomGrup -SamAccountName $nomGrup -Path $ruta -GroupScope $ambit -GroupCategory $categoria -PassThru -ErrorAction Stop |
             Tee-Object -FilePath $log -Append
     }
