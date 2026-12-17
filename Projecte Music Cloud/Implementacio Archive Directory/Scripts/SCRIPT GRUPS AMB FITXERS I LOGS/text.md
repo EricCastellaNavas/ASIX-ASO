@@ -90,4 +90,16 @@ Després d'executar el script amb el CSV incorrecte, he comprovat que detecta co
 
 També he verificat que la comprovació dels grups duplicats continua funcionant correctament i que es conserven els registres anteriors.
 
-El següent pas serà incorporar un control d'
+El següent pas serà incorporar un control d'errors durant la lectura del fitxer CSV.
+
+## Versió 5 - Control d'errors en la lectura del CSV
+
+He detectat que el script no controlava els errors produïts
+durant la lectura del fitxer CSV.
+
+Per solucionar aquest problema, he incorporat un bloc
+try-catch que permet capturar l'error, registrar-lo al
+fitxer de logs i finalitzar l'execució del script.
+
+Per comprovar el funcionament, utilitzaré una ruta que
+apunta a un fitxer CSV inexistent.
