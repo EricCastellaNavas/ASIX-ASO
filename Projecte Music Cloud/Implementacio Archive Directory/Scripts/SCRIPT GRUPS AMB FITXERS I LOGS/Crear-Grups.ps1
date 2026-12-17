@@ -1,10 +1,8 @@
 # Definim la ruta del fitxer de logs
 $log = "$PSScriptRoot\grups.log"
 
-# Intentem llegir el fitxer CSV
-try {
-    $dades = Import-Csv -Path $csv -Delimiter ";" -ErrorAction Stop
-}
+# Definim la ruta del fitxer CSV
+$csv = "$PSScriptRoot\Proves\grups_incorrectes.csv"
 
 # Intentem llegir el fitxer CSV
 try {
@@ -61,7 +59,6 @@ foreach ($fila in $dades) {
     }
     catch {
 
-        # Registrem l'error
         $missatge = "ERROR: $nomGrup - $($_.Exception.Message)"
 
         Write-Host $missatge
