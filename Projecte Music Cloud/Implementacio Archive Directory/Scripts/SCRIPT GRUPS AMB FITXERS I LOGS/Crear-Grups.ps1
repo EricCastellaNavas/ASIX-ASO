@@ -1,8 +1,10 @@
 # Definim la ruta del fitxer de logs
 $log = "$PSScriptRoot\grups.log"
 
-# Definim la ruta del fitxer CSV
-$csv = "$PSScriptRoot\Proves\grups_incorrectes.csv"
+# Intentem llegir el fitxer CSV
+try {
+    $dades = Import-Csv -Path $csv -Delimiter ";" -ErrorAction Stop
+}
 
 # Intentem llegir el fitxer CSV
 try {
