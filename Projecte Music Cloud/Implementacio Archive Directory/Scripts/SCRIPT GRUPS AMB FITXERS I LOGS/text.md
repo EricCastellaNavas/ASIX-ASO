@@ -118,3 +118,16 @@ Després de realitzar les proves, he comprovat que tots els avisos, errors i mis
 
 El següent pas serà incorporar un sistema de reintents d'escriptura al fitxer de logs per evitar la pèrdua de registres en cas de bloqueig temporal del fitxer.
 
+### Resultat de la versió 7
+
+He incorporat un sistema de reintents d'escriptura a la funció `Escriure-Log` per evitar la pèrdua de registres en cas de bloqueig temporal del fitxer de logs.
+
+El script intenta escriure un màxim de cinc vegades, esperant un segon entre cada intent fallit.
+
+He realitzat proves amb els fitxers CSV correcte, incorrecte i inexistent, així com amb la creació d'un grup nou.
+
+També he provocat un bloqueig del fitxer `grups.log` per comprovar el comportament del script davant d'un error d'escriptura.
+
+He verificat que, si no es pot escriure al fitxer, el script mostra un avís. Després de desbloquejar-lo, he tornat a executar el script i he comprovat que els registres es guarden correctament.
+
+El següent pas serà eliminar els grups temporals utilitzats durant les proves i comprovar l'estructura definitiva dels grups del projecte MusicCloud.
