@@ -105,3 +105,16 @@ També he verificat que les comprovacions dels grups duplicats i les rutes inexi
 Dono per solucionat el problema de la lectura del CSV.
 
 El següent pas serà crear una funció que centralitzi el registre dels logs i incorpori la data i l'hora a cada missatge.
+
+### Resultat de la versió 6
+
+He incorporat la funció `Escriure-Log` per centralitzar el registre dels missatges i evitar la repetició de codi.
+
+També he incorporat la data i l'hora a cada registre i he simplificat els missatges de creació correcta dels grups.
+
+He realitzat proves amb grups duplicats, rutes inexistents, la creació d'un grup nou i la lectura d'un fitxer CSV inexistent.
+
+Després de realitzar les proves, he comprovat que tots els avisos, errors i missatges de creació correcta es registren al fitxer `grups.log` amb la data i l'hora corresponents.
+
+El següent pas serà incorporar un sistema de reintents d'escriptura al fitxer de logs per evitar la pèrdua de registres en cas de bloqueig temporal del fitxer.
+
