@@ -39,11 +39,7 @@ foreach ($fila in $dades) {
 
         if ($existeix) {
 
-            $missatge = "AVIS: El grup $nomGrup ja existeix"
-
-            Write-Host $missatge
-            Add-Content -Path $log -Value $missatge
-
+            Escriure-Log "AVIS: El grup $nomGrup ja existeix"
             continue
         }
 
@@ -52,23 +48,16 @@ foreach ($fila in $dades) {
 
         if (-not $rutaExisteix) {
 
-            $missatge = "ERROR: La ruta $ruta no existeix"
-
-            Write-Host $missatge
-            Add-Content -Path $log -Value $missatge
-
+            Escriure-Log "ERROR: La ruta $ruta no existeix"
             continue
         }
 
         # Creem el grup
-        New-ADGroup -Name $nomGrup -SamAccountName $nomGrup -Path $ruta -GroupScope $ambit -GroupCategory $categoria -PassThru -ErrorAction Stop |
-            Tee-Object -FilePath $log -Append
+        New-ADGroup -Name $nomGrup -SamAccountName $nomGrup -Path $ruta -GroupScope $ambit -GroupCategory $categoria -ErrorAction Stop
+
+        Escriure-Log "OK: El grup $nomGrup s'ha creat correctament"
     }
     catch {
-
-        $missatge = "ERROR: $nomGrup - $($_.Exception.Message)"
-
-        Write-Host $missatge
-        Add-Content -Path $log -Value $missatge
+        Escriure-Log "ERROR: $nomGrup - $($_.Exception.Message)"
     }
 }
