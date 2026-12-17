@@ -92,14 +92,16 @@ També he verificat que la comprovació dels grups duplicats continua funcionant
 
 El següent pas serà incorporar un control d'errors durant la lectura del fitxer CSV.
 
-## Versió 5 - Control d'errors en la lectura del CSV
+### Resultat de la versió 5
 
-He detectat que el script no controlava els errors produïts
-durant la lectura del fitxer CSV.
+He incorporat un bloc `try-catch` per controlar els errors durant la lectura del fitxer CSV.
 
-Per solucionar aquest problema, he incorporat un bloc
-try-catch que permet capturar l'error, registrar-lo al
-fitxer de logs i finalitzar l'execució del script.
+Per comprovar el seu funcionament, he modificat temporalment la ruta del CSV perquè apuntés a un fitxer inexistent.
 
-Per comprovar el funcionament, utilitzaré una ruta que
-apunta a un fitxer CSV inexistent.
+Després d'executar el script, he comprovat que detecta correctament l'error, el registra al fitxer `grups.log` i finalitza l'execució sense intentar crear cap grup.
+
+També he verificat que les comprovacions dels grups duplicats i les rutes inexistents continuen funcionant correctament.
+
+Dono per solucionat el problema de la lectura del CSV.
+
+El següent pas serà crear una funció que centralitzi el registre dels logs i incorpori la data i l'hora a cada missatge.
