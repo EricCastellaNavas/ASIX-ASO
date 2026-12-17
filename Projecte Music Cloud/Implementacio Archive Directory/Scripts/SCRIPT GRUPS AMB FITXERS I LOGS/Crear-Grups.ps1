@@ -20,11 +20,7 @@ try {
     $dades = Import-Csv -Path $csv -Delimiter ";" -ErrorAction Stop
 }
 catch {
-    $missatge = "ERROR: No s'ha pogut llegir el CSV - $($_.Exception.Message)"
-
-    Write-Host $missatge
-    Add-Content -Path $log -Value $missatge
-
+    Escriure-Log "ERROR: No s'ha pogut llegir el CSV - $($_.Exception.Message)"
     exit 1
 }
 
