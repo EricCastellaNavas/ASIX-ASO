@@ -131,3 +131,15 @@ També he provocat un bloqueig del fitxer `grups.log` per comprovar el comportam
 He verificat que, si no es pot escriure al fitxer, el script mostra un avís. Després de desbloquejar-lo, he tornat a executar el script i he comprovat que els registres es guarden correctament.
 
 El següent pas serà eliminar els grups temporals utilitzats durant les proves i comprovar l'estructura definitiva dels grups del projecte MusicCloud.
+
+### Finalització del script de creació de grups
+
+Un cop finalitzades les proves de les diferents versions del script, he eliminat els tres grups temporals utilitzats durant el desenvolupament.
+
+Abans d'eliminar-los, he comprovat que no tenien membres ni pertanyien a altres grups.
+
+Finalment, he verificat que Active Directory conté els 10 grups definitius del projecte MusicCloud.
+
+El script incorpora un sistema de registre de logs, control d'errors, detecció de grups duplicats, comprovació de rutes i reintents d'escriptura al fitxer de logs.
+
+Dono per finalitzat el desenvolupament del script de creació de grups.
